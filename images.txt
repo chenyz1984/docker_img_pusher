@@ -2,7 +2,7 @@
 #支持私库#支持私库
 apache/dolphinscheduler-standalone-server
 #bigtop/slaves:3.2.0-centos-7
-easychen/cookiecloud
+#easychen/cookiecloud
 #grafana/grafana
 #bitnami/prometheus
 #zabbix/zabbix-web-nginx-mysql
